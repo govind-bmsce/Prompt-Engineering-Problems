@@ -49,7 +49,7 @@ I cannot log in to my account.	                               Account
 What is the capital of India?	                                  Unknown
 
 
-2. Sentiment Analysis
+# 2. Sentiment Analysis
 Prompt:
 You are a sentiment analysis assistant for an online shopping company. Your task is to analyze customer reviews and identify the overall sentiment expressed by the customer.
 Categories:
@@ -80,7 +80,7 @@ The package contained two items.	Neutral
 The phone is good, but the battery life is terrible.	Negative
 
 
-3. Customer Query Urgency Classification
+# 3. Customer Query Urgency Classification
 Prompt:
 You are a customer support urgency classification assistant. Your task is to analyze customer queries and determine how urgently they need attention based on their importance and potential impact.
 Categories:
